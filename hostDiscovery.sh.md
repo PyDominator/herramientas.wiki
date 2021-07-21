@@ -1,0 +1,1 @@
+este script te permite saber si un host esta abierto o cerrado, para usarlo, solo modifica el valor de ip que viene preinstalado a la ip de la victima, cliente o persona y ejecuta el programa.
