@@ -1,0 +1,1 @@
+este script ya es un poco mas avanzado para su correcta ejecucion debes anexar a la misma la IP que quieres analizar y el script se encarga de numerar los puertos y mostrarte solo los puertos abiertos
