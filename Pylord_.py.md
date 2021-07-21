@@ -1,0 +1,3 @@
+este escript recibe su nombre del Streamer y Amigo Pylord_ la idea esque podras saber practicamente de inmediato el TTL de un SO para asi saber ante que sistema te encuentras, el problema esque solo te arroja el TTL es por eso que debes saber lectura del mismo para reconocer ante que sistema estas, obviamente si esto se te hace incomodo, te animo a modificar el script y haccer que en automatico te diga el nombre del SO.
+
+Pylord_ te quiero <3
