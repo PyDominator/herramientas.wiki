@@ -1,0 +1,3 @@
+script ideal para que twitch te banee...
+
+okno en realidad es un lindo autoroot
